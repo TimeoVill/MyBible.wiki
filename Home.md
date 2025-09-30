@@ -10,4 +10,4 @@ Welcome to the MyBible wiki!
 
 [Unsupervised Models](https://github.com/TimeoVill/MyBible/wiki)
 
-[Evaluation](https://github.com/TimeoVill/MyBible/wiki)
+[Model Evaluation](https://github.com/TimeoVill/MyBible/wiki/Model-Evaluation)
