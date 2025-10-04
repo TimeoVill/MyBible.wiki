@@ -18,7 +18,7 @@ df.corr()
 ```
 # Manipulation des données
 ***
-Drop
+iLoc, Drop
 
 # Visualisation des données
 ***
