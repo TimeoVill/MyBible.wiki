@@ -32,3 +32,19 @@ from sklearn.metrics import r2_score
 
 r2_score(y_test, y_test_predict)
 ```
+
+# Classification
+***
+Precision
+Recall
+F1-Score
+Matrice de confusion
+Courbe ROC
+AUC ROC
+### Log Loss
+Mesure la qualité de la prédiction. <ins>Plus le résultat est proche de 0, plus le modèle est performant.</ins>
+```python
+from sklearn.metrics import log_loss
+
+log_loss(y_test, y_test_predict_proba) #Utiliser predict_proba
+```
