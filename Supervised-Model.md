@@ -64,3 +64,30 @@ import matplotlib.pyplot as plt
 plot_tree(drugTree)
 plt.show()
 ```
+
+### Random Forest
+Régression : 
+```python
+from sklearn.ensemble import RandomForestRegressor
+
+rf = RandomForestRegressor(n_estimators=100, random_state=42)
+rf.fit(X_train, y_train)
+```
+
+### XGBoost
+Régression : 
+```python
+from xgboost import XGBRegressor
+
+xgb = XGBRegressor(n_estimators=100, random_state=42)
+xgb.fit(X_train, y_train)
+```
+
+### KNN
+Régression : ?
+```python
+```
+Classification : 
+```python
+from sklearn.neighbors import KNeighborsClassifier
+```
