@@ -12,7 +12,7 @@ df.tail()
 df.sample()
 ```
 ### Value Counts
-Retourne la fréquence d'apparition des valeurs d'une variable.
+Retourne la fréquence d'apparition des valeurs d'une variable. [Voir l'affichage sous forme d'histogramme](https://github.com/TimeoVill/MyBible/wiki/Pandas-Dataframe#distribution-des-valeurs-dune-variable)
 ```python
 df['var_name'].value_counts()
 ```
