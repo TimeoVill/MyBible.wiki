@@ -42,6 +42,13 @@ model.predict_proba(X_test) #Prédiction en proba (entre 0 et 1)
 ```
 
 ### Decision Tree
+Régression : 
+```python
+from sklearn.tree import DecisionTreeRegressor
+
+dt_reg = DecisionTreeRegressor(criterion = 'squared_error', max_depth=8)
+dt_reg.fit(X_train, y_train)
+```
 Classification :
 ```python
 from sklearn.tree import plot_tree
