@@ -41,6 +41,13 @@ F1-Score
 Matrice de confusion
 Courbe ROC
 AUC ROC
+### Accuracy
+Mesure la proportion de prédictions correctes (nb de prédictions correctes / nb total de prédictions). <ins>Plus le résultat est haut (proche de 1), plus le modèle est performant.</ins>
+```python
+from sklearn.metrics import accuracy_score
+
+accuracy_score(y_test, tree_predictions)
+```
 ### Log Loss
 Mesure la qualité de la prédiction. <ins>Plus le résultat est proche de 0, plus le modèle est performant.</ins>
 ```python
