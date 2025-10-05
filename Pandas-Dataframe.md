@@ -18,6 +18,10 @@ df.corr()
 ```
 # Manipulation des données
 ***
+### Supprimer une variable
+```python
+df.drop('var_name',axis=1)
+```
 iLoc, Drop
 
 # Visualisation des données
