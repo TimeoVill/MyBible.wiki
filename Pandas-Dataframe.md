@@ -79,9 +79,19 @@ plt.show()
 ```
 ### Matrice de corrélation
 Matrice de corrélation complète : 
+```python
+import matplotlib.pyplot as plt
+import seaborn as sns
 
+correlation_matrix = df.corr()
+
+plt.figure(figsize=(10, 8))
+sns.heatmap(correlation_matrix, annot=True, cmap='coolwarm', fmt='.2f', linewidths=0.5)
+```
 Matrice de corrélation sur une seule variable : 
 ```python
+import matplotlib.pyplot as plt
+
 correlation_values = raw_data.corr()['var_name'].drop('var_name')
 correlation_values.plot(kind='barh', figsize=(10, 6))
 ```
