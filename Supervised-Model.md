@@ -40,3 +40,20 @@ Prédiction :
 model.predict(X_test) #Prédiction binaire (0 ou 1)
 model.predict_proba(X_test) #Prédiction en proba (entre 0 et 1)
 ```
+
+### Decision Tree
+Classification :
+```python
+from sklearn.tree import plot_tree
+
+decisionTree= DecisionTreeClassifier(criterion="entropy", max_depth = 4)
+decisionTree.fit(X_train,y_train)
+```
+Visualiser les branches du Decision Tree : 
+```python
+from sklearn.tree import plot_tree
+import matplotlib.pyplot as plt
+
+plot_tree(drugTree)
+plt.show()
+```
