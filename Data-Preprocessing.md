@@ -6,10 +6,32 @@ from sklearn.model_selection import train_test_split
 
 X_train, X_test, y_train, y_test = train_test_split(X,y,test_size=0.2)
 ```
+# Vérifier le dataset
+***
+### Valeur nulle
+Identifier/compter les valeurs nulles du DataFrame.
+```python
+df.isnull().sum()
+```
 
 # Transformer les variables
 ***
-### OneHotEncoder
+### Encoder la variable cible - LabelEncoder / Map
+Convertie les valeurs d'une variable catégorielle en numéro (code).
+LabelEncoder :
+```python
+from sklearn.preprocessing import LabelEncoder
+
+label_encoder = LabelEncoder()
+df['var_name'] = label_encoder.fit_transform(df['var_name'])
+```
+Mapping :
+```python
+custom_map = {'catA':0,'catB':1,'catC':2,'catX':3,'catY':4}
+df['var_num'] = df['var'].map(custom_map)
+```
+### Encoder les variables ordinales - OrdinalEncoder
+### Encoder les variables catégorielles - OneHotEncoder
 ```python
 from sklearn.preprocessing import OneHotEncoder
 
