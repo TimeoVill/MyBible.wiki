@@ -17,10 +17,11 @@ Retourne la fréquence d'apparition des valeurs d'une variable.
 df['var_name'].value_counts()
 ```
 ### Matrice de corrélation
-Calcule la matrice de corrélation.
+Calcule la matrice de corrélation. [Voir affichage d'une matrice de corrélation](url)
 ```python
 df.corr()
 ```
+
 # Manipulation des données
 ***
 ### Supprimer une variable
@@ -75,6 +76,14 @@ plt.ylabel('Count')
 plt.title('Category Distribution')
 plt.xticks(rotation=45)  # Rotate labels for better readability if needed
 plt.show()
+```
+### Matrice de corrélation
+Matrice de corrélation complète : 
+
+Matrice de corrélation sur une seule variable : 
+```python
+correlation_values = raw_data.corr()['var_name'].drop('var_name')
+correlation_values.plot(kind='barh', figsize=(10, 6))
 ```
 
 # Type et format
