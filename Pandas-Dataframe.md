@@ -11,6 +11,11 @@ df.head()
 df.tail()
 df.sample()
 ```
+### Value Counts
+Retourne la fréquence d'apparition des valeurs d'une variable.
+```python
+df['var_name'].value_counts()
+```
 ### Matrice de corrélation
 Calcule la matrice de corrélation.
 ```python
@@ -21,6 +26,7 @@ df.corr()
 ### Supprimer une variable
 ```python
 df.drop('var_name',axis=1)
+df.drop(['var_name1','var_name2'], axis=1)
 ```
 iLoc, Drop
 
@@ -55,6 +61,19 @@ for ax in axes.flatten():
 
 plt.tight_layout()
 plt.gcf().subplots_adjust(wspace=0, hspace=0)
+plt.show()
+```
+### Distribution des valeurs d'une variable
+Afficher la distribution des valeurs d'une variable catégorielle (sous forme d'histogramme).
+```python
+category_counts = df['var'].value_counts()
+
+# Plot the count plot
+plt.bar(category_counts.index, category_counts.values, color='blue')
+plt.xlabel('var')
+plt.ylabel('Count')
+plt.title('Category Distribution')
+plt.xticks(rotation=45)  # Rotate labels for better readability if needed
 plt.show()
 ```
 
