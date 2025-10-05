@@ -17,7 +17,7 @@ Retourne la fréquence d'apparition des valeurs d'une variable.
 df['var_name'].value_counts()
 ```
 ### Matrice de corrélation
-Calcule la matrice de corrélation. [Voir affichage d'une matrice de corrélation](url)
+Calcule la matrice de corrélation. [Voir affichage d'une matrice de corrélation](https://github.com/TimeoVill/MyBible/wiki/Pandas-Dataframe#matrice-de-corr%C3%A9lation-1)
 ```python
 df.corr()
 ```
