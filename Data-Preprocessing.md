@@ -14,6 +14,14 @@ Identifier/compter les valeurs nulles du DataFrame.
 df.isnull().sum()
 ```
 
+# Filtrer
+***
+Filtrer par valeur d'une variable.
+```python
+df = df[df.var_name == value]
+df = df[df.var_name > value]
+```
+
 # Transformer les variables
 ***
 ### Encoder la variable cible - LabelEncoder / Map
