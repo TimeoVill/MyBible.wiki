@@ -6,9 +6,9 @@ Welcome to the MyBible wiki!
 
 [Data Preprocessing](https://github.com/TimeoVill/MyBible/wiki/Data-Preprocessing)
 
-[Supervised Models](https://github.com/TimeoVill/MyBible/wiki/Supervised-Model)
+[Supervised Models](https://github.com/TimeoVill/MyBible/wiki/Supervised-Models)
 
-[Unsupervised Models](https://github.com/TimeoVill/MyBible/wiki)
+[Unsupervised Models](https://github.com/TimeoVill/MyBible/wiki/Unsupervised-Models)
 
 [Model Evaluation](https://github.com/TimeoVill/MyBible/wiki/Model-Evaluation)
 
