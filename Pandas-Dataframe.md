@@ -25,12 +25,21 @@ df.corr()
 
 # Manipulation des données
 ***
+### Sélectionner des variables
+```python
+df = df[['Latitude', 'Longitude']]
+```
 ### Supprimer une variable
 ```python
 df.drop('var_name',axis=1)
 df.drop(['var_name1','var_name2'], axis=1)
 ```
-iLoc, Drop
+### Filtrer selon une variable
+```python
+df = df[df.var_name == value]
+df = df[df.var_name > value]
+```
+iLoc, Trier
 
 # Visualisation des données
 ***
