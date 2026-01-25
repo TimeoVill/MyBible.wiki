@@ -39,6 +39,10 @@ df.drop(['var_name1','var_name2'], axis=1)
 df = df[df.var_name == value]
 df = df[df.var_name > value]
 ```
+### Changer le type d'une variable
+```python
+df[['var_name1','var_name2']] = df[['var_name1','var_name2']].astype('float')
+```
 iLoc, Trier
 
 # Visualisation des données
